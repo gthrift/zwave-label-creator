@@ -30424,7 +30424,99 @@
         },
         {
           "productType": "0x0007",
+          "productId": "0x002f"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0034"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x012b"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0153"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0154"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0155"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0160"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0162"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0163"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0164"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0165"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0166"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0181"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0183"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0184"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x0185"
+        },
+        {
+          "productType": "0x0007",
           "productId": "0x01ba"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x01bb"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x01d1"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x01d6"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x01eb"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x01f4"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x01f5"
+        },
+        {
+          "productType": "0x0007",
+          "productId": "0x01f6"
         }
       ],
       "_sourceFile": "zwave-js/packages/config/config/devices/0x0267/10002020-13x.json"
